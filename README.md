@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark_mode-1795390973.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light_mode-1795390973.svg" />
-    <img alt="Tharusha Gunarathne — CS Undergraduate" src="./assets/light_mode-1795390973.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark_mode-1795998970.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light_mode-1795998970.svg" />
+    <img alt="Tharusha Gunarathne — CS Undergraduate" src="./assets/light_mode-1795998970.svg" />
   </picture>
 </p>
 
